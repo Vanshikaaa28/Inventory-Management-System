@@ -1,6 +1,6 @@
 # Inventory Management System MERN CRUD App
 
-A simple MERN project that lets the user insert, update, delete & get products from the MongoDB.
+A robust full-stack Inventory Management System featuring a responsive React.js frontend and a scalable Node.js/Express REST API backend, utilizing MongoDB for efficient product lifecycle management.
 
 ## To Run App:
 
